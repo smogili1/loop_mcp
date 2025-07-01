@@ -1,0 +1,21 @@
+{
+  "name": "loop-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for processing arrays item by item",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node server.test.js",
+    "test:coverage": "c8 --reporter=text --reporter=lcov node server.test.js",
+    "test:unit": "node server-unit.test.js",
+    "test:unit:coverage": "c8 --reporter=text --reporter=lcov node server-unit.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "c8": "^10.1.3"
+  }
+}
